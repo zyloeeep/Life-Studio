@@ -1,0 +1,65 @@
+/* Sample-gallery pages: scrolling photo strip and the School Ceremonies carousel. */
+@layer components {
+
+  /* Without JavaScript (or with reduced motion) the strip is simply scrollable. */
+  .marquee { @apply overflow-x-auto; }
+  .marquee[data-ready] { @apply overflow-hidden; }
+
+  .marquee-track {
+    @apply flex w-max items-center;
+    animation: marquee var(--marquee-duration, 60s) linear infinite;
+  }
+  .marquee:hover .marquee-track { animation-play-state: paused; }
+  .marquee:not([data-ready]) .marquee-track { animation: none; }
+
+  /* Photos share one height (set per page with --img-h, close to each photo's real
+     resolution so they stay sharp) and keep their own proportions.
+     Each one gets a thin ivory mat and a gold ring, like a mounted print. */
+  .marquee-track img {
+    @apply shrink-0 rounded-[2px];
+    height: min(var(--img-h, 420px), 62vw);
+    width: auto;
+    margin-right: clamp(12px, 1.6vw, 24px);
+    border: 6px solid #f6ecdb;
+    box-sizing: content-box;
+    box-shadow: 0 0 0 1px rgba(223, 200, 145, 0.6), 0 24px 40px -18px rgba(0, 0, 0, 0.7);
+    transition: box-shadow 0.5s ease;
+  }
+  .marquee-track img:hover { box-shadow: 0 0 0 1px #dfc891, 0 28px 46px -16px rgba(0, 0, 0, 0.85); }
+  @keyframes marquee { to { transform: translateX(-50%); } }
+
+  /* ---------- Carousel (School Ceremonies) ---------- */
+  .carousel-track {
+    @apply flex gap-4 overflow-x-auto scroll-smooth py-2;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .carousel-track::-webkit-scrollbar { display: none; }
+  .carousel-slide {
+    @apply relative aspect-[3/2] shrink-0 cursor-zoom-in overflow-hidden rounded-[2px];
+    flex-basis: 82%; scroll-snap-align: start;
+    box-shadow: 0 0 0 1px rgba(223, 200, 145, 0.55), 0 22px 40px -20px rgba(0, 0, 0, 0.7);
+  }
+  .carousel-slide::after {
+    content: ""; position: absolute; inset: 10px; pointer-events: none;
+    border: 1px solid rgba(255, 243, 212, 0.5);
+    transition: inset 0.5s ease, border-color 0.5s ease;
+  }
+  .carousel-slide:hover::after { inset: 15px; border-color: rgba(240, 226, 189, 0.95); }
+  @media (min-width: 768px) { .carousel-slide { flex-basis: calc((100% - 2rem) / 3); } }
+  .carousel-slide img { @apply size-full object-cover transition-transform duration-700 ease-out; }
+  .carousel-slide:hover img { transform: scale(1.04); }
+
+  .carousel-btn {
+    @apply flex size-12 shrink-0 cursor-pointer items-center justify-center rounded-full border border-brass text-xl text-maroon
+      transition-colors duration-300 hover:border-maroon hover:bg-maroon hover:text-champagne-soft disabled:cursor-default disabled:opacity-30 disabled:hover:border-brass disabled:hover:bg-transparent disabled:hover:text-maroon;
+  }
+  .surface-wine .carousel-btn { @apply border-champagne/60 text-champagne; }
+  .surface-wine .carousel-btn:not(:disabled):hover { @apply border-champagne bg-champagne text-wine-deep; }
+  .surface-wine .carousel-btn:disabled:hover { @apply border-champagne/60 bg-transparent text-champagne; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .carousel-track { scroll-behavior: auto; }
+    .carousel-slide:hover img { transform: none; }
+  }
+}

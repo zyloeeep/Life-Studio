@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My reservations - Life Studio</title>
+  <link rel="icon" type="image/png" href="../assets/images/ls-logo.png">
+  <link rel="preload" href="../assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/output.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="../index.html" class="flex items-center" aria-label="Life Studio home">
+      <img src="../assets/images/ls-logo.png" alt="Life Studio - Solutions Multimedias" width="472" height="170" class="h-10 w-auto md:h-12">
+    </a>
+
+    <button id="nav-toggle" type="button" class="relative z-20 flex flex-col p-2 md:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+
+    <div id="nav-backdrop" class="fixed inset-0 hidden bg-wine-deep/50 md:hidden"></div>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="about_page.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="md:ml-3"><a href="Booking.html" data-booking-open class="btn btn-primary btn-sm">Book a session</a></li>
+        </ul>
+    </nav>
+  </header>
+
+  <main class="pt-[72px] md:pt-[84px]">
+    <section class="surface-ivory ornament-rings py-16 lg:py-24">
+      <div class="wrap">
+        <p class="eyebrow animate-rise mb-7">Your bookings</p>
+        <h1 class="display-1 animate-rise">My reservations</h1>
+        <p class="lead mt-8 max-w-xl animate-rise [animation-delay:150ms]">Your saved bookings. They are stored in this browser only.</p>
+      </div>
+    </section>
+
+    <section class="surface-linen pb-24">
+      <div class="wrap max-w-[860px] pt-10 lg:pt-14">
+        <div id="actions" class="mb-6 flex gap-6">
+          <button id="select-all" type="button" class="link-quiet">Select all</button>
+          <button id="unselect-all" type="button" class="link-quiet">Unselect all</button>
+        </div>
+
+        <div id="reservation-list"></div>
+
+        <p id="status" role="status" aria-live="polite" class="mt-6 min-h-6 text-[15px] font-medium text-maroon"></p>
+
+        <div class="mt-4 flex flex-wrap items-center gap-4">
+          <button id="confirm-selected" type="button" class="btn btn-primary">Confirm selected reservation</button>
+          <button id="cancel-selected" type="button" class="btn btn-outline">Cancel selected reservation</button>
+          <button id="clear-all" type="button" class="link-quiet ml-2">Clear all reservations</button>
+        </div>
+
+        <p class="mt-14 border-t border-brass/35 pt-6"><a href="Booking.html" data-booking-open class="link-quiet">Make another booking</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer surface-sand">
+    <div class="wrap grid gap-12 py-16 md:grid-cols-[1.3fr_1fr_1fr_1fr]">
+      <div>
+        <img src="../assets/images/ls-logo.png" alt="Life Studio - Solutions Multimedias" width="472" height="170" loading="lazy" class="h-12 w-auto">
+        <p class="copy mt-5 max-w-xs">Photography and multimedia studio in Lucena City, rooted in over 70 years of family tradition.</p>
+      </div>
+      <div>
+        <p class="label">Explore</p>
+        <ul class="mt-4 space-y-3 text-[15px] text-ink-soft">
+          <li><a href="../index.html" class="transition-colors hover:text-maroon">Home</a></li>
+          <li><a href="about_page.html" class="transition-colors hover:text-maroon">About</a></li>
+          <li><a href="services.html" class="transition-colors hover:text-maroon">Services</a></li>
+          <li><a href="contact.html" class="transition-colors hover:text-maroon">Contact</a></li>
+          <li><a href="reservation.html" class="transition-colors hover:text-maroon">My reservations</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="label">Visit</p>
+        <address class="mt-4 text-[15px] leading-7 text-ink-soft not-italic">39 Enriquez St., Brgy. 2,<br>Lucena City, 4301</address>
+      </div>
+      <div>
+        <p class="label">Get in touch</p>
+        <ul class="mt-4 space-y-3 text-[15px] text-ink-soft">
+          <li><a href="tel:710-8871" class="transition-colors hover:text-maroon">710-8871</a></li>
+          <li>LifeStudio Lucena on Facebook</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-brass/35">
+      <p class="wrap py-6 text-sm text-ink-soft">&copy; Life Studio &ndash; Solutions Multimedias</p>
+    </div>
+  </footer>
+
+  <script src="../js/reservation-store.js"></script>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/booking-modal.js" defer></script>
+  <script src="../js/reservation.js" defer></script>
+</body>
+</html>

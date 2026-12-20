@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Life Studio - Solutions Multimedias</title>
+  <meta name="description" content="Life Studio - Solutions Multimedias. Capturing moments with quality and creativity: weddings, debuts, graduations, school events and more in Lucena City.">
+  <link rel="icon" type="image/png" href="assets/images/ls-logo.png">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/output.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="flex items-center" aria-label="Life Studio home">
+      <img src="assets/images/ls-logo.png" alt="Life Studio - Solutions Multimedias" width="472" height="170" class="h-10 w-auto md:h-12">
+    </a>
+
+    <button id="nav-toggle" type="button" class="relative z-20 flex flex-col p-2 md:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+
+    <div id="nav-backdrop" class="fixed inset-0 hidden bg-wine-deep/50 md:hidden"></div>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" class="nav-link" aria-current="page">Home</a></li>
+          <li><a href="pages/about_page.html" class="nav-link">About</a></li>
+          <li><a href="pages/services.html" class="nav-link">Services</a></li>
+          <li><a href="pages/contact.html" class="nav-link">Contact</a></li>
+          <li class="md:ml-3"><a href="pages/Booking.html" data-booking-open class="btn btn-primary btn-sm">Book a session</a></li>
+        </ul>
+    </nav>
+  </header>
+
+  <main class="pt-[72px] md:pt-[84px]">
+
+    <!-- Hero -->
+    <section class="surface-wine surface-frame overflow-hidden">
+      <div class="wrap grid min-h-[calc(100svh-84px)] items-center gap-10 py-14 lg:grid-cols-[1.1fr_1fr] lg:py-10">
+        <div>
+          <p class="eyebrow animate-rise mb-7">Photography &amp; Multimedia &middot; Lucena City</p>
+          <h1 class="display-1 animate-rise">Capturing moments with quality and creativity.</h1>
+          <p class="mt-8 max-w-md text-lg leading-8 text-paper/75 animate-rise [animation-delay:150ms]">Photography and multimedia services for weddings, debuts, graduations, school events and more, from Life Studio in Lucena City.</p>
+          <div class="mt-10 flex flex-wrap gap-4 animate-rise [animation-delay:300ms]">
+            <a href="pages/Booking.html" data-booking-open class="btn btn-primary">Book a session</a>
+            <a href="pages/services.html" class="btn btn-outline-light">View our work</a>
+          </div>
+        </div>
+
+        <div class="relative mx-auto aspect-square w-full max-w-[460px] animate-rise [animation-delay:200ms] lg:max-w-[620px]">
+          <div class="absolute inset-[4%] rounded-full border border-champagne/30" aria-hidden="true"></div>
+          <div class="absolute inset-[13%] rounded-full border border-champagne/20" aria-hidden="true"></div>
+          <img src="assets/images/design.png" alt="" aria-hidden="true" width="1472" height="1472" class="absolute inset-0 size-full object-contain">
+          <img src="assets/images/camera.png" alt="Vintage film camera wrapped in a strip of film" width="641" height="389" class="absolute top-[28%] left-[7%] w-[93%] drop-shadow-[0_24px_40px_rgba(0,0,0,0.5)]">
+        </div>
+      </div>
+    </section>
+
+    <!-- What we photograph -->
+    <section class="surface-ivory py-20 lg:py-28">
+      <div class="wrap">
+        <div class="flex flex-wrap items-end justify-between gap-6">
+          <div>
+          <p class="eyebrow mb-5">Our work</p>
+          <h2 class="display-2 max-w-xl">Every milestone, photographed with care.</h2>
+          </div>
+          <a href="pages/services.html" class="link-quiet">View all services</a>
+        </div>
+        <div class="mt-12 grid auto-rows-[200px] grid-cols-2 gap-3 md:auto-rows-[300px] md:grid-cols-4 md:gap-4">
+        <a href="pages/Weddings.html" class="frame group relative col-span-2 bg-linen">
+          <img src="assets/images/gallery/wedding/wedding-6.png" alt="A couple sharing a quiet moment, in black and white" width="820" height="420" loading="lazy" class="size-full object-cover">
+          <span class="absolute inset-x-0 bottom-0 z-[3] bg-linear-to-t from-wine-deep/90 via-wine/45 to-transparent px-5 pt-16 pb-5 font-display text-2xl text-champagne-soft md:text-[1.7rem]">Wedding</span>
+        </a>
+        <a href="pages/Debut.html" class="frame group relative bg-linen">
+          <img src="assets/images/gallery/debut/debut-2.jpg" alt="A debutante in a peach ball gown" width="656" height="984" loading="lazy" class="size-full object-cover">
+          <span class="absolute inset-x-0 bottom-0 z-[3] bg-linear-to-t from-wine-deep/90 via-wine/45 to-transparent px-5 pt-16 pb-5 font-display text-2xl text-champagne-soft md:text-[1.7rem]">Debut</span>
+        </a>
+        <a href="pages/graduation.html" class="frame group relative bg-linen">
+          <img src="assets/images/gallery/graduation/graduation-1.png" alt="A graduate in a black toga" width="236" height="303" loading="lazy" class="size-full object-cover">
+          <span class="absolute inset-x-0 bottom-0 z-[3] bg-linear-to-t from-wine-deep/90 via-wine/45 to-transparent px-5 pt-16 pb-5 font-display text-2xl text-champagne-soft md:text-[1.7rem]">Graduation</span>
+        </a>
+        <a href="pages/School%20Ceremonies.html" class="frame group relative bg-linen">
+          <img src="assets/images/gallery/school-ceremonies/school-ceremony-3.png" alt="A school ceremony on stage" width="452" height="302" loading="lazy" class="size-full object-cover">
+          <span class="absolute inset-x-0 bottom-0 z-[3] bg-linear-to-t from-wine-deep/90 via-wine/45 to-transparent px-5 pt-16 pb-5 font-display text-2xl text-champagne-soft md:text-[1.7rem]">School ceremonies</span>
+        </a>
+        <a href="pages/Ordination.html" class="frame group relative bg-linen">
+          <img src="assets/images/gallery/ordination/ordination-2.jpg" alt="An ordination ceremony in a church" width="640" height="960" loading="lazy" class="size-full object-cover">
+          <span class="absolute inset-x-0 bottom-0 z-[3] bg-linear-to-t from-wine-deep/90 via-wine/45 to-transparent px-5 pt-16 pb-5 font-display text-2xl text-champagne-soft md:text-[1.7rem]">Ordination</span>
+        </a>
+        <a href="pages/SchoolID.html" class="frame group relative bg-linen">
+          <img src="assets/images/gallery/school-id/school-id-2.png" alt="A student in a school uniform" width="309" height="413" loading="lazy" class="size-full object-cover">
+          <span class="absolute inset-x-0 bottom-0 z-[3] bg-linear-to-t from-wine-deep/90 via-wine/45 to-transparent px-5 pt-16 pb-5 font-display text-2xl text-champagne-soft md:text-[1.7rem]">School ID</span>
+        </a>
+        <a href="pages/ID%20Materials.html" class="frame group relative bg-linen">
+          <img src="assets/images/gallery/id-materials/id-2.png" alt="Lanyards and ID holders" width="530" height="413" loading="lazy" class="size-full object-cover">
+          <span class="absolute inset-x-0 bottom-0 z-[3] bg-linear-to-t from-wine-deep/90 via-wine/45 to-transparent px-5 pt-16 pb-5 font-display text-2xl text-champagne-soft md:text-[1.7rem]">ID materials</span>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- The studio -->
+    <section class="surface-linen py-20 lg:py-28">
+      <div class="wrap grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
+        <div data-reveal class="offset-frame">
+          <img src="assets/images/about/collage.png" alt="Collage of Life Studio portrait and wedding photography" width="1260" height="716" loading="lazy" class="h-auto w-full">
+        </div>
+        <div>
+          <p class="eyebrow mb-5">Our story</p>
+          <h2 class="display-2">A studio rooted in family tradition.</h2>
+          <p class="lead mt-6 max-w-xl">Life Studio is a trusted photography studio rooted in over 70 years of family tradition and creative excellence.</p>
+          <a href="pages/about_page.html" class="link-quiet mt-8 inline-block">About the studio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Book -->
+    <section class="surface-wine surface-frame py-20 lg:py-28">
+      <div class="wrap grid gap-14 lg:grid-cols-[1.4fr_1fr] lg:items-end">
+        <div>
+          <p class="eyebrow mb-5">Reservations</p>
+          <h2 class="display-2 max-w-xl">Book your session with Life Studio.</h2>
+          <p class="mt-6 max-w-md text-lg leading-8 text-paper/75">Choose a service and a date to reserve your session.</p>
+          <div class="mt-9 flex flex-wrap gap-4">
+            <a href="pages/Booking.html" data-booking-open class="btn btn-primary">Book a session</a>
+            <a href="pages/contact.html" class="btn btn-outline-light">Contact us</a>
+          </div>
+        </div>
+        <div class="border-t border-champagne/30 pt-7 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-12">
+          <p class="text-sm font-semibold text-champagne-soft">Enjoyed our work? Leave a rating.</p>
+          <div class="star-rating mt-4" role="radiogroup" aria-label="Rate Life Studio">
+          <input type="radio" id="star5" name="rating" value="5" class="sr-only"><label for="star5" title="5 stars"><span class="sr-only">5 stars</span></label>
+          <input type="radio" id="star4" name="rating" value="4" class="sr-only"><label for="star4" title="4 stars"><span class="sr-only">4 stars</span></label>
+          <input type="radio" id="star3" name="rating" value="3" class="sr-only"><label for="star3" title="3 stars"><span class="sr-only">3 stars</span></label>
+          <input type="radio" id="star2" name="rating" value="2" class="sr-only"><label for="star2" title="2 stars"><span class="sr-only">2 stars</span></label>
+          <input type="radio" id="star1" name="rating" value="1" class="sr-only"><label for="star1" title="1 star"><span class="sr-only">1 star</span></label>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer surface-sand">
+    <div class="wrap grid gap-12 py-16 md:grid-cols-[1.3fr_1fr_1fr_1fr]">
+      <div>
+        <img src="assets/images/ls-logo.png" alt="Life Studio - Solutions Multimedias" width="472" height="170" loading="lazy" class="h-12 w-auto">
+        <p class="copy mt-5 max-w-xs">Photography and multimedia studio in Lucena City, rooted in over 70 years of family tradition.</p>
+      </div>
+      <div>
+        <p class="label">Explore</p>
+        <ul class="mt-4 space-y-3 text-[15px] text-ink-soft">
+          <li><a href="index.html" class="transition-colors hover:text-maroon">Home</a></li>
+          <li><a href="pages/about_page.html" class="transition-colors hover:text-maroon">About</a></li>
+          <li><a href="pages/services.html" class="transition-colors hover:text-maroon">Services</a></li>
+          <li><a href="pages/contact.html" class="transition-colors hover:text-maroon">Contact</a></li>
+          <li><a href="pages/reservation.html" class="transition-colors hover:text-maroon">My reservations</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="label">Visit</p>
+        <address class="mt-4 text-[15px] leading-7 text-ink-soft not-italic">39 Enriquez St., Brgy. 2,<br>Lucena City, 4301</address>
+      </div>
+      <div>
+        <p class="label">Get in touch</p>
+        <ul class="mt-4 space-y-3 text-[15px] text-ink-soft">
+          <li><a href="tel:710-8871" class="transition-colors hover:text-maroon">710-8871</a></li>
+          <li>LifeStudio Lucena on Facebook</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-brass/35">
+      <p class="wrap py-6 text-sm text-ink-soft">&copy; Life Studio &ndash; Solutions Multimedias</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/reveal.js" defer></script>
+  <script src="js/booking-modal.js" defer></script>
+</body>
+</html>

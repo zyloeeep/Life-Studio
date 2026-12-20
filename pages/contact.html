@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Life Studio</title>
+  <meta name="description" content="Contact Life Studio in Lucena City: phone 710-8871, Facebook, and 39 Enriquez St., Brgy. 2, Lucena City.">
+  <link rel="icon" type="image/png" href="../assets/images/ls-logo.png">
+  <link rel="preload" href="../assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/output.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="../index.html" class="flex items-center" aria-label="Life Studio home">
+      <img src="../assets/images/ls-logo.png" alt="Life Studio - Solutions Multimedias" width="472" height="170" class="h-10 w-auto md:h-12">
+    </a>
+
+    <button id="nav-toggle" type="button" class="relative z-20 flex flex-col p-2 md:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+
+    <div id="nav-backdrop" class="fixed inset-0 hidden bg-wine-deep/50 md:hidden"></div>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="about_page.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="contact.html" class="nav-link" aria-current="page">Contact</a></li>
+          <li class="md:ml-3"><a href="Booking.html" data-booking-open class="btn btn-primary btn-sm">Book a session</a></li>
+        </ul>
+    </nav>
+  </header>
+
+  <main class="pt-[72px] md:pt-[84px]">
+    <section class="surface-ivory ornament-rings py-16 lg:py-24">
+      <div class="wrap">
+        <p class="eyebrow animate-rise mb-7">Get in touch</p>
+        <h1 class="display-1 animate-rise">Contact</h1>
+        <p class="lead mt-8 max-w-xl animate-rise [animation-delay:150ms]">Reach out to Life Studio to ask about a session or to make a booking.</p>
+      </div>
+    </section>
+
+    <section class="surface-linen pb-24">
+      <div class="wrap grid gap-16 pt-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-24 lg:pt-20">
+
+        <div>
+          <h2 class="display-3">Visit or call</h2>
+          <dl class="mt-8 divide-y divide-brass/35 border-y border-brass/35">
+            <div class="flex gap-5 py-6">
+              <img src="../assets/images/contact/location.png" alt="" aria-hidden="true" width="160" height="160" class="size-6 shrink-0 object-contain">
+              <div>
+                <dt class="label">Address</dt>
+                <dd class="mt-1 leading-7 text-ink-soft">39 Enriquez St., Brgy. 2,<br>Lucena City, 4301</dd>
+              </div>
+            </div>
+            <div class="flex gap-5 py-6">
+              <img src="../assets/images/contact/phone.png" alt="" aria-hidden="true" width="160" height="160" class="size-6 shrink-0 object-contain">
+              <div>
+                <dt class="label">Phone</dt>
+                <dd class="mt-1 text-ink-soft"><a href="tel:710-8871" class="transition-colors hover:text-maroon">710-8871</a></dd>
+              </div>
+            </div>
+            <div class="flex gap-5 py-6">
+              <img src="../assets/images/contact/facebook.png" alt="" aria-hidden="true" width="140" height="140" class="size-6 shrink-0 object-contain">
+              <div>
+                <dt class="label">Facebook</dt>
+                <!-- TODO: link this to the studio's Facebook page URL -->
+                <dd class="mt-1 text-ink-soft">LifeStudio Lucena</dd>
+              </div>
+            </div>
+          </dl>
+          <div class="frame mt-10" data-reveal>
+            <img src="../assets/images/gallery/wedding/wedding-3.png" alt="A couple smiling together outdoors" width="713" height="420" loading="lazy" class="aspect-[3/2] w-full object-cover">
+          </div>
+        </div>
+
+        <div>
+          <h2 class="display-3">Send us a message</h2>
+          <form id="contact-form" class="mt-8 flex flex-col gap-7">
+            <div>
+              <label for="contact-email" class="label">Your email</label>
+              <input id="contact-email" type="email" required autocomplete="email" class="field mt-2">
+            </div>
+            <div>
+              <label for="contact-message" class="label">Your message</label>
+              <textarea id="contact-message" required rows="6" class="field mt-2 resize-none"></textarea>
+            </div>
+            <div>
+              <button type="submit" class="btn btn-primary">Send message</button>
+            </div>
+            <p id="form-status" role="status" class="hidden border-l-2 border-brass bg-paper/80 p-4 text-[15px] leading-7 text-ink"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer surface-sand">
+    <div class="wrap grid gap-12 py-16 md:grid-cols-[1.3fr_1fr_1fr_1fr]">
+      <div>
+        <img src="../assets/images/ls-logo.png" alt="Life Studio - Solutions Multimedias" width="472" height="170" loading="lazy" class="h-12 w-auto">
+        <p class="copy mt-5 max-w-xs">Photography and multimedia studio in Lucena City, rooted in over 70 years of family tradition.</p>
+      </div>
+      <div>
+        <p class="label">Explore</p>
+        <ul class="mt-4 space-y-3 text-[15px] text-ink-soft">
+          <li><a href="../index.html" class="transition-colors hover:text-maroon">Home</a></li>
+          <li><a href="about_page.html" class="transition-colors hover:text-maroon">About</a></li>
+          <li><a href="services.html" class="transition-colors hover:text-maroon">Services</a></li>
+          <li><a href="contact.html" class="transition-colors hover:text-maroon">Contact</a></li>
+          <li><a href="reservation.html" class="transition-colors hover:text-maroon">My reservations</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="label">Visit</p>
+        <address class="mt-4 text-[15px] leading-7 text-ink-soft not-italic">39 Enriquez St., Brgy. 2,<br>Lucena City, 4301</address>
+      </div>
+      <div>
+        <p class="label">Get in touch</p>
+        <ul class="mt-4 space-y-3 text-[15px] text-ink-soft">
+          <li><a href="tel:710-8871" class="transition-colors hover:text-maroon">710-8871</a></li>
+          <li>LifeStudio Lucena on Facebook</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-brass/35">
+      <p class="wrap py-6 text-sm text-ink-soft">&copy; Life Studio &ndash; Solutions Multimedias</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/reveal.js" defer></script>
+  <script src="../js/booking-modal.js" defer></script>
+  <script src="../js/contact.js" defer></script>
+</body>
+</html>

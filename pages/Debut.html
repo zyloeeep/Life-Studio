@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Debut - Life Studio</title>
+  <meta name="description" content="Celebrate your milestone 18th birthday with stunning photos that showcase your elegance and personality. We capture every highlight of your special night-from the grand entrance to the memorable traditions.">
+  <link rel="icon" type="image/png" href="../assets/images/ls-logo.png">
+  <link rel="preload" href="../assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/output.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="../index.html" class="flex items-center" aria-label="Life Studio home">
+      <img src="../assets/images/ls-logo.png" alt="Life Studio - Solutions Multimedias" width="472" height="170" class="h-10 w-auto md:h-12">
+    </a>
+
+    <button id="nav-toggle" type="button" class="relative z-20 flex flex-col p-2 md:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+
+    <div id="nav-backdrop" class="fixed inset-0 hidden bg-wine-deep/50 md:hidden"></div>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="about_page.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link" aria-current="page">Services</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="md:ml-3"><a href="Booking.html" data-booking-open class="btn btn-primary btn-sm">Book a session</a></li>
+        </ul>
+    </nav>
+  </header>
+
+  <main class="pt-[72px] md:pt-[84px]">
+    <section class="surface-ivory ornament-rings py-14 lg:py-20">
+      <div class="wrap">
+        <a href="services.html" class="link-quiet">All services</a>
+        <p class="eyebrow mt-9 flex animate-rise">Sample gallery</p>
+        <h1 class="display-1 mt-5 animate-rise">Debut</h1>
+        <p class="lead mt-8 max-w-2xl animate-rise [animation-delay:150ms]">Celebrate your milestone 18th birthday with stunning photos that showcase your elegance and personality. We capture every highlight of your special night&mdash;from the grand entrance to the memorable traditions.</p>
+      </div>
+    </section>
+
+    <section class="marquee surface-wine py-14 lg:py-20 [--img-h:560px]" aria-label="Debut photo gallery">
+      <div class="marquee-track" data-marquee>
+        <img src="../assets/images/gallery/debut/debut-1.jpg" alt="Debut photo 1" width="656" height="984">
+        <img src="../assets/images/gallery/debut/debut-2.jpg" alt="Debut photo 2" width="656" height="984">
+        <img src="../assets/images/gallery/debut/debut-3.jpg" alt="Debut photo 3" width="656" height="984">
+        <img src="../assets/images/gallery/debut/debut-4.jpg" alt="Debut photo 4" width="656" height="984">
+      </div>
+    </section>
+
+    <section class="surface-linen py-20 lg:py-28">
+      <div class="wrap flex flex-wrap items-center justify-between gap-8">
+        <h2 class="display-3 max-w-md">Interested in this service?</h2>
+        <div class="flex flex-wrap items-center gap-6">
+          <a href="Booking.html" data-booking-open class="btn btn-primary">Book a session</a>
+          <a href="contact.html" class="link-quiet">Contact us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer surface-sand">
+    <div class="wrap grid gap-12 py-16 md:grid-cols-[1.3fr_1fr_1fr_1fr]">
+      <div>
+        <img src="../assets/images/ls-logo.png" alt="Life Studio - Solutions Multimedias" width="472" height="170" loading="lazy" class="h-12 w-auto">
+        <p class="copy mt-5 max-w-xs">Photography and multimedia studio in Lucena City, rooted in over 70 years of family tradition.</p>
+      </div>
+      <div>
+        <p class="label">Explore</p>
+        <ul class="mt-4 space-y-3 text-[15px] text-ink-soft">
+          <li><a href="../index.html" class="transition-colors hover:text-maroon">Home</a></li>
+          <li><a href="about_page.html" class="transition-colors hover:text-maroon">About</a></li>
+          <li><a href="services.html" class="transition-colors hover:text-maroon">Services</a></li>
+          <li><a href="contact.html" class="transition-colors hover:text-maroon">Contact</a></li>
+          <li><a href="reservation.html" class="transition-colors hover:text-maroon">My reservations</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="label">Visit</p>
+        <address class="mt-4 text-[15px] leading-7 text-ink-soft not-italic">39 Enriquez St., Brgy. 2,<br>Lucena City, 4301</address>
+      </div>
+      <div>
+        <p class="label">Get in touch</p>
+        <ul class="mt-4 space-y-3 text-[15px] text-ink-soft">
+          <li><a href="tel:710-8871" class="transition-colors hover:text-maroon">710-8871</a></li>
+          <li>LifeStudio Lucena on Facebook</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-brass/35">
+      <p class="wrap py-6 text-sm text-ink-soft">&copy; Life Studio &ndash; Solutions Multimedias</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/gallery.js" defer></script>
+  <script src="../js/booking-modal.js" defer></script>
+</body>
+</html>

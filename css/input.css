@@ -1,0 +1,52 @@
+/*
+ * Life Studio - Tailwind CSS entry file.
+ * Build with:  npm run build:css   (or  npm run watch:css  while editing)
+ * Output:      css/output.css  (the only stylesheet the pages load)
+ */
+@import "tailwindcss" source(none);
+
+/* Custom CSS: fonts, base defaults, shared components, gallery strips. */
+@import "./custom/fonts.css";
+@import "./custom/base.css";
+@import "./custom/components.css";
+@import "./custom/gallery.css";
+
+/* Which files Tailwind scans for class names (JS too: some markup is built by script). */
+@source "../index.html";
+@source "../pages";
+@source "../js";
+
+/* ---- Design tokens ---------------------------------------------------------
+   Use them as normal classes: bg-paper, text-ink-soft, text-maroon, font-display ... */
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+
+  /* Premium palette: warm ivory + champagne neutrals, deep burgundy, rich brown, gold accents */
+  --color-paper: #f6ecdb;        /* page background (warm ivory) */
+  --color-linen: #ead9b9;        /* soft alternate sections (champagne beige) */
+  --color-sand: #dcc59c;         /* deeper beige: footer, panels */
+  --color-ink: #2b1810;          /* text (rich dark brown) */
+  --color-ink-soft: #5a4238;     /* body text */
+  --color-maroon: #761228;       /* burgundy: primary actions + active states */
+  --color-maroon-deep: #520b1a;
+  --color-wine: #3d0b18;         /* dark burgundy sections */
+  --color-wine-deep: #26060d;    /* darkest burgundy: overlays, backdrops */
+  --color-cocoa: #35201a;        /* dark brown sections */
+  --color-brass: #b08d4f;        /* gold hairlines, borders, decorative accents */
+  --color-brass-deep: #856527;   /* gold used for small text on light backgrounds */
+  --color-champagne: #dfc891;    /* gold on dark backgrounds */
+  --color-champagne-soft: #f0e2bd;
+
+  --animate-rise: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-pop-in: pop-in 0.22s ease-out;
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes pop-in {
+    from { transform: scale(0.97); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+}

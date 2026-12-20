@@ -1,0 +1,18 @@
+/* Base element defaults. */
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-paper font-sans text-ink antialiased; }
+  ::selection { background: var(--color-maroon); color: var(--color-champagne-soft); }
+  :focus-visible { outline: 2px solid var(--color-maroon); outline-offset: 3px; }
+  dialog { color: inherit; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+}
+
+/* Inside the "Book now" popup the popup already dims the page, so the pickers don't dim again
+   (only these two pickers; the popup itself and the photo viewer keep their own dimmed backdrop).
+   (Unlayered on purpose so it beats the backdrop utilities.) */
+html:not(.standalone) #service-dialog::backdrop,
+html:not(.standalone) #calendar-dialog::backdrop { background: transparent; }

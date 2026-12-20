@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Ceremonies - Life Studio</title>
+  <meta name="description" content="From moving-up events to recognition days, we capture every proud moment on stage and off. Relive the excitement, joy, and memories of your school milestones through vibrant, lasting photos.">
+  <link rel="icon" type="image/png" href="../assets/images/ls-logo.png">
+  <link rel="preload" href="../assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/output.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="../index.html" class="flex items-center" aria-label="Life Studio home">
+      <img src="../assets/images/ls-logo.png" alt="Life Studio - Solutions Multimedias" width="472" height="170" class="h-10 w-auto md:h-12">
+    </a>
+
+    <button id="nav-toggle" type="button" class="relative z-20 flex flex-col p-2 md:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+
+    <div id="nav-backdrop" class="fixed inset-0 hidden bg-wine-deep/50 md:hidden"></div>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="about_page.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link" aria-current="page">Services</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="md:ml-3"><a href="Booking.html" data-booking-open class="btn btn-primary btn-sm">Book a session</a></li>
+        </ul>
+    </nav>
+  </header>
+
+  <main class="pt-[72px] md:pt-[84px]">
+    <section class="surface-ivory ornament-rings py-14 lg:py-20">
+      <div class="wrap">
+        <a href="services.html" class="link-quiet">All services</a>
+        <p class="eyebrow mt-9 flex animate-rise">Sample gallery</p>
+        <h1 class="display-1 mt-5 animate-rise">School Ceremonies</h1>
+        <p class="lead mt-8 max-w-2xl animate-rise [animation-delay:150ms]">From moving-up events to recognition days, we capture every proud moment on stage and off. Relive the excitement, joy, and memories of your school milestones through vibrant, lasting photos.</p>
+      </div>
+    </section>
+
+    <section class="surface-wine py-14 lg:py-20" aria-label="School ceremony photo carousel">
+      <div class="wrap">
+      <div class="mb-6 flex justify-end gap-3">
+        <button type="button" class="carousel-btn" data-carousel-prev aria-label="Previous photos">&#8249;</button>
+        <button type="button" class="carousel-btn" data-carousel-next aria-label="Next photos">&#8250;</button>
+      </div>
+      <div class="carousel-track" data-carousel-track>
+          <button type="button" class="carousel-slide" aria-label="View school ceremony photo 6 larger">
+            <img src="../assets/images/gallery/school-ceremonies/school-ceremony-6.png" alt="School ceremony photo 6" width="452" height="301" loading="lazy">
+          </button>
+          <button type="button" class="carousel-slide" aria-label="View school ceremony photo 5 larger">
+            <img src="../assets/images/gallery/school-ceremonies/school-ceremony-5.png" alt="School ceremony photo 5" width="452" height="301" loading="lazy">
+          </button>
+          <button type="button" class="carousel-slide" aria-label="View school ceremony photo 4 larger">
+            <img src="../assets/images/gallery/school-ceremonies/school-ceremony-4.png" alt="School ceremony photo 4" width="452" height="301" loading="lazy">
+          </button>
+          <button type="button" class="carousel-slide" aria-label="View school ceremony photo 3 larger">
+            <img src="../assets/images/gallery/school-ceremonies/school-ceremony-3.png" alt="School ceremony photo 3" width="452" height="302" loading="lazy">
+          </button>
+          <button type="button" class="carousel-slide" aria-label="View school ceremony photo 2 larger">
+            <img src="../assets/images/gallery/school-ceremonies/school-ceremony-2.png" alt="School ceremony photo 2" width="453" height="302" loading="lazy">
+          </button>
+          <button type="button" class="carousel-slide" aria-label="View school ceremony photo 1 larger">
+            <img src="../assets/images/gallery/school-ceremonies/school-ceremony-1.png" alt="School ceremony photo 1" width="432" height="302" loading="lazy">
+          </button>
+      </div>
+      </div>
+    </section>
+
+    <section class="surface-linen py-20 lg:py-28">
+      <div class="wrap mt-8 flex flex-wrap items-center justify-between gap-8">
+        <h2 class="display-3 max-w-md">Interested in this service?</h2>
+        <div class="flex flex-wrap items-center gap-6">
+          <a href="Booking.html" data-booking-open class="btn btn-primary">Book a session</a>
+          <a href="contact.html" class="link-quiet">Contact us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full-size photo viewer -->
+  <dialog id="photo-viewer" aria-label="Photo viewer" class="m-auto max-h-[92dvh] max-w-[92vw] bg-transparent p-0 backdrop:bg-wine-deep/95">
+    <img id="photo-viewer-img" src="" alt="" class="max-h-[90dvh] max-w-[90vw]">
+  </dialog>
+
+  <footer class="site-footer surface-sand">
+    <div class="wrap grid gap-12 py-16 md:grid-cols-[1.3fr_1fr_1fr_1fr]">
+      <div>
+        <img src="../assets/images/ls-logo.png" alt="Life Studio - Solutions Multimedias" width="472" height="170" loading="lazy" class="h-12 w-auto">
+        <p class="copy mt-5 max-w-xs">Photography and multimedia studio in Lucena City, rooted in over 70 years of family tradition.</p>
+      </div>
+      <div>
+        <p class="label">Explore</p>
+        <ul class="mt-4 space-y-3 text-[15px] text-ink-soft">
+          <li><a href="../index.html" class="transition-colors hover:text-maroon">Home</a></li>
+          <li><a href="about_page.html" class="transition-colors hover:text-maroon">About</a></li>
+          <li><a href="services.html" class="transition-colors hover:text-maroon">Services</a></li>
+          <li><a href="contact.html" class="transition-colors hover:text-maroon">Contact</a></li>
+          <li><a href="reservation.html" class="transition-colors hover:text-maroon">My reservations</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="label">Visit</p>
+        <address class="mt-4 text-[15px] leading-7 text-ink-soft not-italic">39 Enriquez St., Brgy. 2,<br>Lucena City, 4301</address>
+      </div>
+      <div>
+        <p class="label">Get in touch</p>
+        <ul class="mt-4 space-y-3 text-[15px] text-ink-soft">
+          <li><a href="tel:710-8871" class="transition-colors hover:text-maroon">710-8871</a></li>
+          <li>LifeStudio Lucena on Facebook</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-brass/35">
+      <p class="wrap py-6 text-sm text-ink-soft">&copy; Life Studio &ndash; Solutions Multimedias</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/carousel.js" defer></script>
+  <script src="../js/booking-modal.js" defer></script>
+</body>
+</html>

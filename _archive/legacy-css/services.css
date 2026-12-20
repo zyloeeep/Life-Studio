@@ -1,0 +1,353 @@
+body {
+    background: linear-gradient(90deg, #F2F2F2 0.22%, #F1E1B8 48.08%, #B8AD8E 99.93%);
+    margin: 0;
+    padding: 0;
+    font-family: Roboto, sans-serif;
+}
+
+
+.navbar{
+    background:#FFF; 
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "Azeret Mono";
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    z-index: 1000;
+
+}
+
+.logo a{
+    color: #000;
+    font-weight: 300;
+
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+
+}
+
+ul li a{
+    color: #000;
+    font-family: "Azeret Mono", monospace;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 24px;
+
+}
+
+h2 {
+    color: #573737;
+    font-family: Montserrat, sans-serif;
+    text-align: center;
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    padding-top: 80px;
+    padding-bottom: 0;
+    margin: 0;
+}
+
+h3 {
+    color: #000;
+    font-family: Montserrat;
+    font-size: 42px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    margin: 0 0 10px 0;
+}
+
+p {
+    color: rgba(0, 0, 0, 0.74);
+    font-family: Roboto;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+
+    
+
+.wedding,
+.debut,
+.Schoolcere,
+.school-ID,
+.graduation,
+.Ordination,
+.idmaterials {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 65px 0;
+}
+
+.debut,
+.Schoolcere,
+.school-ID {
+    flex-direction: row-reverse;
+}
+
+.service-cont {
+    height: 400px;
+    color: rgba(0, 0, 0, 0.74);
+    font-family: Roboto, sans-serif;
+    font-size: 29px;
+    font-style: normal;
+    font-weight: 200;
+    line-height: normal;
+    margin-right: 10%;
+    padding-top: 0;
+}
+
+.wed-cont,
+.grad-cont,
+.ordi-cont,
+.idmaterials-cont {
+    margin-left: 10%;
+    margin-right: 0;
+}
+
+.deb-cont,
+.schoolcere-cont,
+.school-ID-cont {
+    margin-right: 150px;
+}
+
+.pic {
+    position: relative;
+    width: 450px;
+    height: 375px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pic-id {
+    position: relative;
+    width: 475;
+    height: 375px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 125px;
+    margin-left: 125px;
+    
+
+}
+
+.bg {
+    position: absolute;
+    width: 550px;
+    height: 375px;
+    border-radius: 30px;
+    background: #E6DEC8;
+    z-index: 0;
+}
+
+.bg-id {
+    position: absolute;
+    width: 347px;
+    height: 387px;
+    border-radius: 30px;
+    background: #E6DEC8;
+    z-index: 0;
+    margin-left: -65px;
+}
+
+.bgid {
+    position: absolute;
+    width: 347px;
+    height: 387px;
+    border-radius: 30px;
+    background: #E6DEC8;
+    z-index: 0;
+    margin-left: 10px;
+}
+img {
+    width: 500px;
+    height: auto;
+    border-radius: 40px;
+    object-fit: cover;
+    flex-shrink: 0;
+    line-height: 0;
+    position: relative;
+    padding: 2%;
+    z-index: 1;
+    display: block;
+}
+
+.schoolid {
+    width: 500px;
+    height: auto;
+    border-radius: 40px;
+    object-fit: cover;
+    flex-shrink: 0;
+    line-height: 0;
+    position: relative;
+    padding: 2%;
+    z-index: 1;
+    display: block;
+    margin-left: -67px;
+    
+}
+
+.pic-id img {
+    width: auto;
+    height: 347px;
+    border-radius: 40px;
+    object-fit: cover;
+    flex-shrink: 0;
+    line-height: 0;
+    position: relative;
+    padding: 2%;
+    z-index: 1;
+    display: block;
+}
+
+a{
+    text-decoration: none;
+}
+
+.Button {
+    display: flex;
+    gap: 50px;
+    margin-top: 20px;
+}
+
+.btn {
+    display: flex;
+    width: 160px;
+    height: 45px;
+    padding: 11px 17px;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-shrink: 0;
+    border-radius: 100px;
+    background: #F5DFA8;
+    box-shadow: -9px 18px 4px 0 rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+    color: #000;
+    text-align: center;
+    font-family: "Azeret Mono", monospace;
+    font-size: 25px;
+    font-style: normal;
+    font-weight: bold;
+    line-height: normal;
+    border: none;
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover {
+    background: #F6ECD0;
+}
+
+.btn:active {
+    background: #9A927D;
+    transform: translateY(4px);
+    box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.25);
+}
+
+.wed_line,
+.grad-line,
+.debut_line,
+.schoolcere_line,
+.school-ID_line,
+.ordi_line {
+    width: 820px;
+    height: 3px;
+    background: #000;
+    border: none;
+}
+
+.wed_line,
+.grad-line,
+.ordi_line {
+    margin-left: auto;
+    margin-right: 70px;
+}
+
+.debut_line,
+.schoolcere_line,
+.school-ID_line {
+    margin-left: 60px;
+    margin-right: auto;
+}
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: white;
+    padding: 15px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar .logo img {
+    height: 75px;
+    width: auto;
+    max-width: 250px;
+    object-fit: contain;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 18px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.navbar ul li a:hover {
+    color: #8B0000;
+}
+
+.navbar ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    background-color: #8B0000;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.navbar ul li a:hover::after {
+    width: 100%;
+}
+
+
+body {
+    padding-top: 120px; 
+}
+
+

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Life Studio</title>
+  <meta name="description" content="Life Studio is a trusted photography studio rooted in over 70 years of family tradition and creative excellence, in the heart of Lucena City.">
+  <link rel="icon" type="image/png" href="../assets/images/ls-logo.png">
+  <link rel="preload" href="../assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/output.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="../index.html" class="flex items-center" aria-label="Life Studio home">
+      <img src="../assets/images/ls-logo.png" alt="Life Studio - Solutions Multimedias" width="472" height="170" class="h-10 w-auto md:h-12">
+    </a>
+
+    <button id="nav-toggle" type="button" class="relative z-20 flex flex-col p-2 md:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+
+    <div id="nav-backdrop" class="fixed inset-0 hidden bg-wine-deep/50 md:hidden"></div>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="about_page.html" class="nav-link" aria-current="page">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="md:ml-3"><a href="Booking.html" data-booking-open class="btn btn-primary btn-sm">Book a session</a></li>
+        </ul>
+    </nav>
+  </header>
+
+  <main class="pt-[72px] md:pt-[84px]">
+
+    <!-- Introduction -->
+    <section class="surface-ivory ornament-rings py-16 lg:py-24">
+      <div class="wrap grid items-center gap-12 lg:grid-cols-[1.05fr_1fr] lg:gap-16">
+        <div>
+          <p class="eyebrow animate-rise mb-7">About the studio</p>
+          <h1 class="display-1 animate-rise">A trusted studio, rooted in family tradition.</h1>
+          <p class="lead mt-8 max-w-xl animate-rise [animation-delay:150ms]">We specialize in capturing life&rsquo;s milestones with warmth, professionalism, and a personal touch.</p>
+          <div class="mt-9 flex flex-wrap items-center gap-6 animate-rise [animation-delay:250ms]">
+            <a href="services.html" class="btn btn-primary">See our services</a>
+            <a href="contact.html" class="link-quiet">Contact the studio</a>
+          </div>
+        </div>
+        <div class="offset-frame animate-rise [animation-delay:200ms]">
+          <img src="../assets/images/about/collage.png" alt="Collage of Life Studio portrait and wedding photography" width="1260" height="716" class="h-auto w-full">
+        </div>
+      </div>
+    </section>
+
+    <!-- The studio -->
+    <section class="surface-linen py-20 lg:py-28">
+      <div class="wrap grid gap-10 lg:grid-cols-[1fr_1.6fr] lg:gap-20">
+        <div>
+          <p class="font-display text-[clamp(6rem,14vw,11rem)] leading-[0.9] font-medium text-maroon">70+</p>
+          <hr class="divider-gold mt-8 max-w-[220px]" aria-hidden="true">
+          <p class="eyebrow mt-6">years of family tradition</p>
+        </div>
+        <div>
+          <p class="eyebrow mb-5">Who we are</p>
+          <h2 class="display-2">The studio</h2>
+          <p class="mt-8 max-w-[34ch] font-display text-[1.75rem] leading-[1.3] md:text-[2.1rem]">Life Studio is a trusted photography studio rooted in over 70 years of family tradition and creative excellence.</p>
+          <p class="copy mt-8">Located in the heart of the community, our space blends vintage charm with modern functionality&mdash;from the iconic spiral staircase to our glass-fronted facade and bustling editing workstation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photographs -->
+    <section class="surface-ivory py-20 lg:py-28">
+      <div class="wrap grid grid-cols-2 gap-3 md:grid-cols-12 md:gap-4">
+        <figure class="col-span-1 h-[260px] frame md:col-span-3 md:h-[440px]" data-reveal>
+          <img src="../assets/images/gallery/ordination/ordination-2.jpg" alt="An ordination ceremony in a church" width="640" height="960" loading="lazy" class="size-full object-cover">
+        </figure>
+        <figure class="col-span-1 h-[260px] frame md:col-span-5 md:h-[440px]" data-reveal>
+          <img src="../assets/images/gallery/wedding/wedding-2.png" alt="A couple embracing outdoors" width="630" height="420" loading="lazy" class="size-full object-cover">
+        </figure>
+        <figure class="col-span-2 h-[300px] frame md:col-span-4 md:h-[440px]" data-reveal>
+          <img src="../assets/images/gallery/debut/debut-1.jpg" alt="A debutante in a peach ball gown" width="656" height="984" loading="lazy" class="size-full object-cover object-top">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="surface-sand py-20 lg:py-28">
+      <div class="wrap grid gap-12 lg:grid-cols-[1fr_1.4fr] lg:gap-20">
+        <div>
+          <p class="eyebrow mb-5">What we offer</p>
+          <h2 class="display-2">Services</h2>
+          <p class="copy mt-6">Whether you&rsquo;re booking a portrait session, commemorating a wedding, or celebrating a family legacy, Life Studio offers high-quality photography tailored to your needs. Our services include:</p>
+        </div>
+        <dl>
+          <div class="grid gap-1 border-t border-brass/40 py-6 md:grid-cols-[1fr_1.2fr] md:gap-8 ">
+            <dt class="font-display text-[1.75rem] leading-tight font-medium">Portraits</dt>
+            <dd class="text-[15px] leading-7 text-ink-soft">Individual, family, and generational sessions</dd>
+          </div>
+          <div class="grid gap-1 border-t border-brass/40 py-6 md:grid-cols-[1fr_1.2fr] md:gap-8 ">
+            <dt class="font-display text-[1.75rem] leading-tight font-medium">Event Coverage</dt>
+            <dd class="text-[15px] leading-7 text-ink-soft">Weddings, anniversaries, and special occasions</dd>
+          </div>
+          <div class="grid gap-1 border-t border-brass/40 py-6 md:grid-cols-[1fr_1.2fr] md:gap-8 ">
+            <dt class="font-display text-[1.75rem] leading-tight font-medium">Studio Shoots</dt>
+            <dd class="text-[15px] leading-7 text-ink-soft">Professional setups for personal or commercial use</dd>
+          </div>
+          <div class="grid gap-1 border-t border-brass/40 py-6 md:grid-cols-[1fr_1.2fr] md:gap-8 ">
+            <dt class="font-display text-[1.75rem] leading-tight font-medium">Photo Restoration &amp; Editing</dt>
+            <dd class="text-[15px] leading-7 text-ink-soft">Preserving and enhancing treasured memories</dd>
+          </div>
+          <div class="grid gap-1 border-t border-brass/40 py-6 md:grid-cols-[1fr_1.2fr] md:gap-8 border-b">
+            <dt class="font-display text-[1.75rem] leading-tight font-medium">Custom Packages</dt>
+            <dd class="text-[15px] leading-7 text-ink-soft">Flexible options to suit every budget and story</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Statement -->
+    <section class="surface-cocoa surface-frame py-24 lg:py-36">
+      <div class="wrap">
+        <span class="block font-display text-[5rem] leading-none text-champagne/70" aria-hidden="true">&ldquo;</span>
+        <p class="max-w-4xl font-display text-[clamp(2rem,4.6vw,3.75rem)] leading-[1.12] font-medium">We specialize in capturing life&rsquo;s milestones with warmth, professionalism, and a personal touch.</p>
+      </div>
+    </section>
+
+    <!-- Close -->
+    <section class="surface-ivory py-20 lg:py-28">
+      <div class="wrap flex flex-wrap items-center justify-between gap-8">
+        <h2 class="display-3 max-w-lg">Ready to book your session?</h2>
+        <div class="flex flex-wrap items-center gap-6">
+          <a href="Booking.html" data-booking-open class="btn btn-primary">Book a session</a>
+          <a href="services.html" class="link-quiet">Browse services</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer surface-sand">
+    <div class="wrap grid gap-12 py-16 md:grid-cols-[1.3fr_1fr_1fr_1fr]">
+      <div>
+        <img src="../assets/images/ls-logo.png" alt="Life Studio - Solutions Multimedias" width="472" height="170" loading="lazy" class="h-12 w-auto">
+        <p class="copy mt-5 max-w-xs">Photography and multimedia studio in Lucena City, rooted in over 70 years of family tradition.</p>
+      </div>
+      <div>
+        <p class="label">Explore</p>
+        <ul class="mt-4 space-y-3 text-[15px] text-ink-soft">
+          <li><a href="../index.html" class="transition-colors hover:text-maroon">Home</a></li>
+          <li><a href="about_page.html" class="transition-colors hover:text-maroon">About</a></li>
+          <li><a href="services.html" class="transition-colors hover:text-maroon">Services</a></li>
+          <li><a href="contact.html" class="transition-colors hover:text-maroon">Contact</a></li>
+          <li><a href="reservation.html" class="transition-colors hover:text-maroon">My reservations</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="label">Visit</p>
+        <address class="mt-4 text-[15px] leading-7 text-ink-soft not-italic">39 Enriquez St., Brgy. 2,<br>Lucena City, 4301</address>
+      </div>
+      <div>
+        <p class="label">Get in touch</p>
+        <ul class="mt-4 space-y-3 text-[15px] text-ink-soft">
+          <li><a href="tel:710-8871" class="transition-colors hover:text-maroon">710-8871</a></li>
+          <li>LifeStudio Lucena on Facebook</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-brass/35">
+      <p class="wrap py-6 text-sm text-ink-soft">&copy; Life Studio &ndash; Solutions Multimedias</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/reveal.js" defer></script>
+  <script src="../js/booking-modal.js" defer></script>
+</body>
+</html>
